@@ -1,0 +1,16 @@
+.headingg{
+text-align: center;
+font-weight: 600;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 60px;
+}
+
+.tnc{
+padding-top: 40px;
+    padding-left: 2.5rem;
+    padding-bottom: 30px;
+    font-size: 20px;
+    font-weight: 600;
+    color: grey;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
